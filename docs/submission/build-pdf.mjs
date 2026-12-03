@@ -240,7 +240,7 @@ const html = `<!doctype html><html><head><meta charset="utf-8"><title>${esc(file
 
 <section class="arch">
   <h2>Part 1: Architecture</h2>
-  ${existsSync(diagram) ? `<div class="rot"><img src="${pathToFileURL(diagram).href}"></div>` : missing("docs/submission/architecture.png (M3-14)")}
+  ${existsSync(diagram) ? `<img src="${pathToFileURL(diagram).href}" style="max-width:100%;max-height:260mm;border:0.6pt solid #000;filter:grayscale(100%)">` : missing("docs/submission/architecture.png (M3-14)")}
 </section>
 
 <section class="page">
