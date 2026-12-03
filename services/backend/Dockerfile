@@ -10,6 +10,7 @@ COPY package.json package-lock.json ./
 RUN npm ci --omit=dev --ignore-scripts && npm cache clean --force
 
 FROM node:24.22.3-alpine3.24 AS runtime
+RUN apk update --no-cache && apk upgrade --no-cache
 ENV NODE_ENV=production \
     PORT=3000
 WORKDIR /app
